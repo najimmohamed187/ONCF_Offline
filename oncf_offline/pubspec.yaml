@@ -1,0 +1,36 @@
+
+name: oncf_offline
+description: "oncf_offline"
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Dépendances pour la gestion d'état, les requêtes réseau et la base de données
+  flutter_riverpod: ^2.5.1
+  dio: ^5.5.0+1
+  sqflite: ^2.3.4
+  path: ^1.9.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# Configuration pour flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false  # On désactive la génération pour iOS
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
